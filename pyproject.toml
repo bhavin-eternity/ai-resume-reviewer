@@ -7,7 +7,9 @@ authors = [
     { name = "Mr.Robot", email = "robot@admin.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi>=0.141.1",
+]
 
 [project.scripts]
 ai-resume-reviewer = "ai_resume_reviewer:main"
